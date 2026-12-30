@@ -51,7 +51,3 @@ if speed >80:
     speed=80
     print("Speed limited to:", speed)
 
-#Q10 check even
-num = int(input("Enter a number: "))
-if num % 2 == 0:
-    print("Even number")
